@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  /* ── Colors ──────────────────────────────────────────────── */
+  --color-background:      #000000;
+  --color-surface:         #1d1d1f;
+  --color-surface-elevated:#2a2a2d;
+  --color-card:            #272729;
+  --color-foreground:      #f5f5f7;
+  --color-foreground-dark: #1d1d1f;
+  --color-surface-alt:     #f5f5f7;
+  --color-muted:           #6e6e73;
+  --color-muted-2:         #aeaeb2;
+  --color-accent:          #0071e3;
+  --color-accent-dark:     #2997ff;
+  --color-link-light:      #0066cc;
+  --color-border:          rgb(255 255 255 / 0.08);
+  --color-border-hover:    rgb(255 255 255 / 0.18);
+
+  /* ── Typography ─────────────────────────────────────────── */
+  --font-sans:    "SF Pro Text", "SF Pro Icons", ui-sans-serif, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: "SF Pro Display", "SF Pro Icons", ui-sans-serif, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono:    var(--font-geist-mono), ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* ── Easing ─────────────────────────────────────────────── */
+  --ease-expo:         cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-expo:      cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out-expo:  cubic-bezier(0.87, 0, 0.13, 1);
+
+  /* ── Radius ─────────────────────────────────────────────── */
+  --radius-sm:   5px;    /* micro: small containers, tags */
+  --radius-md:   8px;    /* standard: buttons, product cards */
+  --radius-lg:   12px;   /* large: feature panels */
+  --radius-card: 8px;    /* product cards */
+  --radius-pill: 980px;  /* CTA links, navigation pills */
+
+  /* ── Shadows ────────────────────────────────────────────── */
+  --shadow-card: 3px 5px 30px 0px rgba(0, 0, 0, 0.22);
+}
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--color-accent);
+    color: #fff;
+  }
+}

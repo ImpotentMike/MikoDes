@@ -1,0 +1,11 @@
+A design system is not a component library. It is a set of decisions — about spacing, colour, type, motion, and interaction — that have been elevated to rules. The library implements those rules in code. The distinction matters because you can have a library without a system (a collection of inconsistent components) and you can have a system without a fully-built library (a set of principles not yet encoded). A component library without an underlying system is just a collection of shapes. What you want is the system first.
+
+The unit of a design system is the decision, not the component. A button is a component. The rule that all interactive elements have a minimum touch target of 44px is a decision. The rule that all transitions use ease-out-expo at 300ms is a decision. The rule that colour is never used as the sole indicator of state is a decision. Decisions are what make a system coherent — they mean that a new component, built by anyone, will still feel like it belongs to the same family. Without decisions codified into constraints, a library grows by accumulation rather than by design.
+
+Systems resist entropy. Codebases drift — colour values get hardcoded, spacings get eyeballed, components develop one-off variations that slowly diverge from the canonical version. A well-maintained system makes drift visible. It gives designers and engineers a shared language and a shared reference point. Without it, every new feature is a negotiation about first principles; with it, most decisions are already made and the team's energy goes into the work itself.
+
+<Callout kind="example">
+  The tokens in this project — `--color-accent`, `--ease-expo`, `--radius-card` — are a minimal design system. They encode decisions. Anything that uses them inherits those decisions automatically, and changing a single token updates every component that references it.
+</Callout>
+
+The best time to start a system is at the beginning of a project, when the cost of consistency is low. The second best time is now. Start with colour and spacing tokens, then extract the most-repeated components, then add documentation as you go. A system that is 40% documented and 80% adopted is more valuable than one that is 100% documented and ignored.

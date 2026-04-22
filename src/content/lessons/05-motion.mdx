@@ -1,0 +1,19 @@
+Motion should answer a question the user already has. When a panel slides in from the right, it communicates spatial origin — the content came from somewhere. When an item fades in from below, it signals arrival — something new has entered the scene. When a button scales down on press, it confirms contact — the interface registered the input. Motion that does not answer a question, or that answers one nobody was asking, should be removed. It costs attention without returning meaning.
+
+Easing is what separates motion that feels designed from motion that feels mechanical. Linear movement looks like a spreadsheet cell being dragged. Ease-out — fast start, slow finish — feels physical and natural, like an object decelerating after being released. Ease-in-out has rhythm and is appropriate for elements moving across the screen. These are not aesthetic preferences; they are the result of how humans perceive movement in the physical world. Interfaces that use linear easing throughout feel uncanny in a way that is hard to articulate but impossible to ignore once you see it.
+
+<EasingCompare />
+
+Duration matters as much as easing. A 100ms transition is imperceptible — functional but invisible. A 500ms transition is noticeable — it asks the user to wait and should only appear when the content warrants the pause. The range between 200ms and 400ms is where most interface motion lives: fast enough to feel responsive, slow enough to be readable. Long transitions — 600ms and above — are only justified for full-screen reveals or page transitions, where the scale of the change earns the scale of the animation.
+
+<DurationLadder />
+
+<Callout kind="pitfall">
+  Staggering every list item on page load is tempting and almost always wrong. If the content is important enough to show, it is important enough to show immediately. Entrance animations should be brief and subtle. When they become the point, they are in the way.
+</Callout>
+
+<Choreography />
+
+The test for any animation is whether the page feels worse without it. Remove the transition. Does the interaction feel broken, or just different? If different, the transition was decorative. If broken — if the context of where the content came from is genuinely lost — then the motion was doing work, and it earns its place.
+
+<ReducedMotionDemo />
